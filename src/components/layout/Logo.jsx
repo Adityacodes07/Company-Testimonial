@@ -4,7 +4,7 @@ export default function Logo() {
   return (
     <Link to="/" className="flex items-center">
       <img
-        src="../public/logo.png"
+        src="../../../public/logo.png"
         alt="Midhil Technologies"
         className="h-12 w-auto"
       />
